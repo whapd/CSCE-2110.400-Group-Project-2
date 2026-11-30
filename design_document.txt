@@ -1,7 +1,7 @@
 DESIGN DOCUMENT
 
 This design document goes over and explains the design choices made for the many parts of this project, to help give a clear outline of how this program is structured and why it's structured the way it is.
-To begin, the many functionalities of this program are divided into classes, each confined to their own respective header and implementation files respectively. main.cpp utilizes each of these header files and the functions and structures within them. To explain each grouping of files briefly, the loadfile files use the loadfile class to load data from input files, the HashTable files use the HashTable class to create and structure a hash table, the Graph files use the Graph class to build an adjacency list based off of loaded data, _______. The functionality of some of these classes will be described in further detail below.
+To begin, the many functionalities of this program are divided into classes, each confined to their own respective header and implementation files respectively. main.cpp utilizes each of these header files and the functions and structures within them. To explain each grouping of files briefly, the loadfile files use the loadfile class to load data from input files, the HashTable files use the HashTable class to create and structure a hash table, the Graph files use the Graph class to build an adjacency list based off of loaded data, among other files. The functionality of some of these classes will be described in further detail below.
 
 
 Hash Table:
@@ -9,10 +9,10 @@ The hash table for this project is implemented via the HashTable class, defined 
 Additionally, within the HashTable class are two custom functions to hash/convert inputted data into forms usable in the hash table. The function hash() is meant to convert a proper facility ID in string form into a usable integer key which is returned from the function. hash() takes each character in the ID, multiplies it by 19 (a number I chose at random), and adds it with that original character's value.
 
 Graph:
-The graph for this program is implemented with the Graph class, defined in the Graph.h and Graph.cpp files. As suggested and after some research, I decided to utilize an adjacency list to implement the graph due to its low amount of space and flexible, fast iteration and implementation.
+The graph for this program is implemented with the Graph class, defined in the Graph.h and Graph.cpp files. As suggested by the project instructions and after some research, I decided to utilize an adjacency list to implement the graph due to its low amount of space and flexible, fast iteration and implementation. This adjacency list comes in the form of a two-dimensional vector of buildings and what buildings they connect to as determined by connections.txt in the form of vector<vector<string>>. This setup is similar to the two-dimensional vector in the HashTable class, with what could be considered separate chaining implemented, although while the separate chaining used in the HashTable class is meant to handle collisions, this separate chaining is meant to organize multiple connections attributed to one building.
 
 BFS/Shortest Path:
-The Breadth First Search and Shortest Path algorithms/functions are included within the Graph class, due to the fact that both algorithms directly utilize the graph and its components.
+The Breadth First Search and Shortest Path algorithms/functions are included within the Graph class, due to the fact that both functions directly utilize the graph and its components. Both of these functions operate similarly, as the Shortest Path algorithm builds off the Breadth First Search algorithm, and so both functions include a queue to organize buildings/neighbors meant to be visited and a vector to organize buildings already visited (the Shortest Path function also uses an extra vector to keep track of the starting building for the search).
 
 Tree:
 
