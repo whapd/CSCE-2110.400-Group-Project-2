@@ -1,7 +1,7 @@
 DESIGN DOCUMENT
 
 This design document goes over and explains the design choices made for the many parts of this project, to help give a clear outline of how this program is structured and why it's structured the way it is.
-To begin, the many functionalities of this program are divided into classes, each confined to their own respective header and implementation files respectively. main.cpp utilizes each of these header files and the functions and structures within them. To explain each grouping of files briefly, the loadfile files use the loadfile class to load data from input files, the HashTable files use the HashTable class to create and structure a hash table, the Graph files use the Graph class to build an adjacency list based off of loaded data, among other files. The functionality of some of these classes will be described in further detail below.
+To begin, the many functionalities of this program are divided into classes, each confined to their own respective header and implementation files respectively. main.cpp utilizes each of these header files and the functions and structures within them. To explain each grouping of files briefly, the loadfile files use the loadfile class to load data from input files, the HashTable files use the HashTable class to create and structure a hash table, the Graph files use the Graph class to build an adjacency list based off of loaded data, the TreeNode files use the TreeNode class to build a tree using pointers, among other files. The functionality of some of these classes will be described in further detail below.
 
 
 Hash Table:
@@ -15,5 +15,6 @@ BFS/Shortest Path:
 The Breadth First Search and Shortest Path algorithms/functions are included within the Graph class, due to the fact that both functions directly utilize the graph and its components. Both of these functions operate similarly, as the Shortest Path algorithm builds off the Breadth First Search algorithm, and so both functions include a queue to organize buildings/neighbors meant to be visited and a vector to organize buildings already visited (the Shortest Path function also uses an extra vector to keep track of the starting building for the search).
 
 Tree:
+The program's tree is not finished entirely, but it was planned to implement this tree using nodes and pointers similar to a linked list. This tree would be divided into two classes, the Tree class to dictate functionality for the entire tree and the TreeNode class to set up and dictate functionality for nodes within the tree, with a header file and source file for each class. The files for the Tree class have not been added yet, but most code for the TreeNode class is finished; this class involves the name of the department the node represents and a vector of pointers which point to the node's children. This way, nodes can be added easily to the tree, and as this design makes this tree a general tree, many children can be added to a node.
 
 Reports:
