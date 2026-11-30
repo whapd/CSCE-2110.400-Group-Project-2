@@ -12,4 +12,6 @@ HashTable: implements a hash table to store facility IDs, used in searching for 
 
 Graph: implements a graph via an adjacency list to show buildings and connections between buildings
 
+TreeNode: implements some functionality for the tree to organize departments
+
 To install and run: This program is designed to run on the UNT CELL machines on Linux. To run this program on the UNT CELL Machines, download each file within this project on GitHub and upload them to the CELL Machine to compile. Compile every source code file together into one program, either compiling every file together or separately and linking each file into the program, then execute the program to operate the system.
