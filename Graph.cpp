@@ -80,7 +80,7 @@ void Graph::BFS(string std::start) {
 void Graph::ShortestPath(std::string start, std::string end) {
         vector<string> visited;
         queue<string> toVisit;
-        vector<string parent(buildings.size(), "");
+        vector<string> parent(buildings.size(), "");
 
         visited.push_back(start);
         toVisit.push(start);
