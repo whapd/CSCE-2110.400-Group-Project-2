@@ -1,6 +1,6 @@
 #include <iostream>
 #include <cctype>
-#include "loadfile.h"
+#include "fileLoad.h"
 using namespace std;
 
 // printMenu prints out full menu upon call
@@ -27,9 +27,11 @@ void printMenu() {
 }
 
 int main() {
+	fileLoad getData;
+
 	// DO: GET FILENAME AND LOAD FILES
 	cout << "Loading campus database..." << endl;
-	loadfile();
+	getData.loadFiles();
 	cout << "Loading complete." << endl;
 
 	int choice = 0;
@@ -47,6 +49,7 @@ int main() {
 
 		if (choice == 1) {
 			cout << "STUB: VIEW ALL FACILITIES" << endl;
+			getData.printFacilities();
 		}
 
 		else if (choice == 2) {

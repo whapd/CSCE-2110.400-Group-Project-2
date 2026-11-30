@@ -1,0 +1,14 @@
+//
+// Created by Ben on 11/29/2026.
+//
+
+#ifndef CSCE_2110_400_GROUP_PROJECT_2_DISPLAY_H
+#define CSCE_2110_400_GROUP_PROJECT_2_DISPLAY_H
+
+
+class display
+{
+};
+
+
+#endif //CSCE_2110_400_GROUP_PROJECT_2_DISPLAY_H
