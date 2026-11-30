@@ -1,6 +1,6 @@
-
 Dylan Rudolph:
-So far I have implemented the hash function within the files HashTable.h and HashTable.cpp
+Owned design_document.txt, the HashTable files, the Graph files, the TreeNode files, and shared main.cpp with Ben.
+I mostly worked on the code within HashTable.h and HashTable.cpp, Graph.h and Graph.cpp, TreeNode.h and TreeNode.cpp, and design_document.txt. I additionally created the setup for main.cpp, the menu and starter functions in the file, and helped troubleshoot and check added functionality to main.cpp. I found a few bugs in my own code as I worked on them, some examples being a few typos in Graph.cpp with the declaration of vectors and original placeholder names for vectors I used while beginning to work on the file, and fixed them accordingly.
 
 Ben Schockmel:
 I created the github repository, and created a class that loads data from files into vectors.
